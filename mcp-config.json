@@ -1,0 +1,398 @@
+{
+  "$schema_note": "SuperCalculator stateless MCP config example. Endpoint and API key are placeholders — fill before use.",
+  "mcpServers": {
+    "supercalculator": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supercalculator/mcp-server@latest"
+      ],
+      "env": {
+        "SUPERCALC_DOMAIN": "www.supercalculator.top",
+        "SUPERCALC_GATEWAY": "rapidapi",
+        "SUPERCALC_API_KEY": "<GET_FROM_RAPIDAPI_OR_SMITHERY>"
+      }
+    }
+  },
+  "stateless_http_endpoint": "https://REPLACE-WITH-YOUR-MCP-ENDPOINT/mcp",
+  "endpoint_is_placeholder": true,
+  "transport": "stateless-json-rpc",
+  "zero_retention": true,
+  "article": {
+    "id": "TRD-00685",
+    "key": "coal-washability-unit-system-0-vs-100-clean-coal-yield",
+    "kind": "trend",
+    "domain": "CH",
+    "sub_category": "CH-05",
+    "report_url": "https://www.supercalculator.top/insights/coal-washability-unit-system-0-vs-100-clean-coal-yield"
+  },
+  "response_fields": [
+    "result",
+    "scientific_basis",
+    "audit_summary",
+    "audit_trail",
+    "report_url",
+    "citation",
+    "warnings",
+    "quota_remaining"
+  ],
+  "tools": [
+    {
+      "name": "calc_ch_2565_e12_mineral_processing_03_008_ch_2565",
+      "name_source": "generated from id + slug",
+      "calculator_id": "CH-2565",
+      "slug": "e12-mineral_processing-03-008--ch-2565",
+      "site_url": "https://www.supercalculator.top/calc/e12-mineral_processing-03-008--ch-2565",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "mass_130": {
+            "type": "number",
+            "description": "mass_130 (kg)",
+            "default": 18
+          },
+          "mass_130_unit": {
+            "type": "string",
+            "enum": [
+              "kg",
+              "t",
+              "g",
+              "lb"
+            ],
+            "default": "kg"
+          },
+          "mass_140": {
+            "type": "number",
+            "description": "mass_140 (kg)",
+            "default": 12
+          },
+          "mass_140_unit": {
+            "type": "string",
+            "enum": [
+              "kg",
+              "t",
+              "g",
+              "lb"
+            ],
+            "default": "kg"
+          },
+          "mass_150": {
+            "type": "number",
+            "description": "mass_150 (kg)",
+            "default": 3
+          },
+          "mass_150_unit": {
+            "type": "string",
+            "enum": [
+              "kg",
+              "t",
+              "g",
+              "lb"
+            ],
+            "default": "kg"
+          },
+          "mass_160": {
+            "type": "number",
+            "description": "mass_160 (kg)",
+            "default": 2
+          },
+          "mass_160_unit": {
+            "type": "string",
+            "enum": [
+              "kg",
+              "t",
+              "g",
+              "lb"
+            ],
+            "default": "kg"
+          },
+          "mass_170": {
+            "type": "number",
+            "description": "mass_170 (kg)",
+            "default": 6
+          },
+          "mass_170_unit": {
+            "type": "string",
+            "enum": [
+              "kg",
+              "t",
+              "g",
+              "lb"
+            ],
+            "default": "kg"
+          },
+          "mass_180": {
+            "type": "number",
+            "description": "mass_180 (kg)",
+            "default": 9
+          },
+          "mass_180_unit": {
+            "type": "string",
+            "enum": [
+              "kg",
+              "t",
+              "g",
+              "lb"
+            ],
+            "default": "kg"
+          },
+          "ash_130": {
+            "type": "number",
+            "description": "ash_130 (%)",
+            "default": 5
+          },
+          "ash_130_unit": {
+            "type": "string",
+            "enum": [
+              "%"
+            ],
+            "default": "%"
+          },
+          "ash_140": {
+            "type": "number",
+            "description": "ash_140 (%)",
+            "default": 8
+          },
+          "ash_140_unit": {
+            "type": "string",
+            "enum": [
+              "%"
+            ],
+            "default": "%"
+          },
+          "ash_150": {
+            "type": "number",
+            "description": "ash_150 (%)",
+            "default": 12
+          },
+          "ash_150_unit": {
+            "type": "string",
+            "enum": [
+              "%"
+            ],
+            "default": "%"
+          },
+          "ash_160": {
+            "type": "number",
+            "description": "ash_160 (%)",
+            "default": 18
+          },
+          "ash_160_unit": {
+            "type": "string",
+            "enum": [
+              "%"
+            ],
+            "default": "%"
+          },
+          "ash_170": {
+            "type": "number",
+            "description": "ash_170 (%)",
+            "default": 25
+          },
+          "ash_170_unit": {
+            "type": "string",
+            "enum": [
+              "%"
+            ],
+            "default": "%"
+          },
+          "ash_180": {
+            "type": "number",
+            "description": "ash_180 (%)",
+            "default": 40
+          },
+          "ash_180_unit": {
+            "type": "string",
+            "enum": [
+              "%"
+            ],
+            "default": "%"
+          },
+          "separation_density": {
+            "type": "number",
+            "description": "separation_density (g/cm3)",
+            "default": 1.5
+          },
+          "separation_density_unit": {
+            "type": "string",
+            "enum": [
+              "g/cm3",
+              "kg/m3",
+              "t/m3"
+            ],
+            "default": "g/cm3"
+          }
+        },
+        "required": [
+          "mass_130",
+          "mass_140",
+          "mass_150",
+          "mass_160",
+          "mass_170",
+          "mass_180",
+          "ash_130",
+          "ash_140",
+          "ash_150",
+          "ash_160",
+          "ash_170",
+          "ash_180",
+          "separation_density"
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "clean_coal_yield": {
+            "type": "number",
+            "description": "clean_coal_yield (%)"
+          },
+          "clean_coal_ash": {
+            "type": "number",
+            "description": "clean_coal_ash (%)"
+          },
+          "total_mass": {
+            "type": "number",
+            "description": "total_mass (kg)"
+          },
+          "near_density_yield": {
+            "type": "number",
+            "description": "near_density_yield (%)"
+          },
+          "float_yield_130": {
+            "type": "number",
+            "description": "float_yield_130 (%)"
+          }
+        }
+      },
+      "source": "src/e12-mineral_processing-03-008--ch-2565.js"
+    },
+    {
+      "name": "calc_ch_1914_e7_wafer_fab_equipment_06_004_ch_1914",
+      "name_source": "generated from id + slug",
+      "calculator_id": "CH-1914",
+      "slug": "e7-wafer_fab_equipment-06-004--ch-1914",
+      "site_url": "https://www.supercalculator.top/calc/e7-wafer_fab_equipment-06-004--ch-1914",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "hf_concentration": {
+            "type": "number",
+            "description": "hf_concentration (wt%)",
+            "default": 1
+          },
+          "hf_concentration_unit": {
+            "type": "string",
+            "enum": [
+              "wt%",
+              "mol/L"
+            ],
+            "default": "wt%"
+          },
+          "temperature": {
+            "type": "number",
+            "description": "temperature (°C)",
+            "default": 25
+          },
+          "temperature_unit": {
+            "type": "string",
+            "enum": [
+              "°C",
+              "K"
+            ],
+            "default": "°C"
+          },
+          "etch_time": {
+            "type": "number",
+            "description": "etch_time (s)",
+            "default": 60
+          },
+          "etch_time_unit": {
+            "type": "string",
+            "enum": [
+              "s",
+              "min"
+            ],
+            "default": "s"
+          },
+          "particle_diameter": {
+            "type": "number",
+            "description": "particle_diameter (nm)",
+            "default": 100
+          },
+          "particle_diameter_unit": {
+            "type": "string",
+            "enum": [
+              "nm",
+              "µm"
+            ],
+            "default": "nm"
+          },
+          "oxide_thickness": {
+            "type": "number",
+            "description": "oxide_thickness (nm)",
+            "default": 10
+          },
+          "oxide_thickness_unit": {
+            "type": "string",
+            "enum": [
+              "nm",
+              "Å"
+            ],
+            "default": "nm"
+          },
+          "megasonic_intensity": {
+            "type": "number",
+            "description": "megasonic_intensity (W/cm²)",
+            "default": 0
+          },
+          "megasonic_intensity_unit": {
+            "type": "string",
+            "enum": [
+              "W/cm²",
+              "mW/cm²"
+            ],
+            "default": "W/cm²"
+          }
+        },
+        "required": [
+          "hf_concentration",
+          "temperature",
+          "etch_time",
+          "particle_diameter",
+          "oxide_thickness",
+          "megasonic_intensity"
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "particle_removal_efficiency": {
+            "type": "number",
+            "description": "particle_removal_efficiency (%)"
+          },
+          "ph_value": {
+            "type": "number",
+            "description": "ph_value (-)"
+          },
+          "hf_molarity": {
+            "type": "number",
+            "description": "hf_molarity (mol/L)"
+          },
+          "etch_rate": {
+            "type": "number",
+            "description": "etch_rate (Å/min)"
+          },
+          "etch_depth": {
+            "type": "number",
+            "description": "etch_depth (Å)"
+          },
+          "oxide_loss_ratio": {
+            "type": "number",
+            "description": "oxide_loss_ratio (%)"
+          }
+        }
+      },
+      "source": "src/e7-wafer_fab_equipment-06-004--ch-1914.js"
+    }
+  ]
+}

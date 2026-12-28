@@ -1,0 +1,21 @@
+{
+  "article_id": "TRD-00685",
+  "article_key": "coal-washability-unit-system-0-vs-100-clean-coal-yield",
+  "title_en": "0% vs 100%: One Washability Calculator, Four Runs, a Full-Scale Spread",
+  "source_report": "https://www.supercalculator.top/insights/coal-washability-unit-system-0-vs-100-clean-coal-yield",
+  "chart_type": "bar",
+  "unit": "%",
+  "labels": [
+    "SI",
+    "Engineering",
+    "Imperial label",
+    "Mixed"
+  ],
+  "values": [
+    0,
+    99.9953,
+    100,
+    100
+  ],
+  "highlight_index": 0
+}

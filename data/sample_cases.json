@@ -1,0 +1,779 @@
+{
+  "article_id": "TRD-00685",
+  "article_key": "coal-washability-unit-system-0-vs-100-clean-coal-yield",
+  "content_type": "data_trend_report",
+  "domain": "CH",
+  "sub_category": "CH-05",
+  "report_url": "https://www.supercalculator.top/insights/coal-washability-unit-system-0-vs-100-clean-coal-yield",
+  "calculators": [
+    {
+      "id": "CH-2565",
+      "slug": "e12-mineral_processing-03-008--ch-2565",
+      "url": "https://www.supercalculator.top/calc/e12-mineral_processing-03-008--ch-2565",
+      "standard_ref": "EXT12-GBT478",
+      "title_en": "Float-Sink Test & Washability · 50 kg Coal Sample · Theoretical Clean Coal Yield Calculator",
+      "title_zh": "浮沉试验与可选性 · 煤样 50 kg · 理论精煤产率计算器",
+      "source_file": "src/e12-mineral_processing-03-008--ch-2565.js",
+      "schema_definition": {
+        "inputs": [
+          {
+            "key": "mass_130",
+            "type": "number",
+            "default_value": 18,
+            "min": 0,
+            "max": 1000000,
+            "step": 0.1,
+            "default_unit": "kg",
+            "allowed_units": [
+              "kg",
+              "t",
+              "g",
+              "lb"
+            ],
+            "unit_factors_to_si": {
+              "kg": 1,
+              "t": 1000,
+              "g": 0.001,
+              "lb": 0.45359237
+            }
+          },
+          {
+            "key": "mass_140",
+            "type": "number",
+            "default_value": 12,
+            "min": 0,
+            "max": 1000000,
+            "step": 0.1,
+            "default_unit": "kg",
+            "allowed_units": [
+              "kg",
+              "t",
+              "g",
+              "lb"
+            ],
+            "unit_factors_to_si": {
+              "kg": 1,
+              "t": 1000,
+              "g": 0.001,
+              "lb": 0.45359237
+            }
+          },
+          {
+            "key": "mass_150",
+            "type": "number",
+            "default_value": 3,
+            "min": 0,
+            "max": 1000000,
+            "step": 0.1,
+            "default_unit": "kg",
+            "allowed_units": [
+              "kg",
+              "t",
+              "g",
+              "lb"
+            ],
+            "unit_factors_to_si": {
+              "kg": 1,
+              "t": 1000,
+              "g": 0.001,
+              "lb": 0.45359237
+            }
+          },
+          {
+            "key": "mass_160",
+            "type": "number",
+            "default_value": 2,
+            "min": 0,
+            "max": 1000000,
+            "step": 0.1,
+            "default_unit": "kg",
+            "allowed_units": [
+              "kg",
+              "t",
+              "g",
+              "lb"
+            ],
+            "unit_factors_to_si": {
+              "kg": 1,
+              "t": 1000,
+              "g": 0.001,
+              "lb": 0.45359237
+            }
+          },
+          {
+            "key": "mass_170",
+            "type": "number",
+            "default_value": 6,
+            "min": 0,
+            "max": 1000000,
+            "step": 0.1,
+            "default_unit": "kg",
+            "allowed_units": [
+              "kg",
+              "t",
+              "g",
+              "lb"
+            ],
+            "unit_factors_to_si": {
+              "kg": 1,
+              "t": 1000,
+              "g": 0.001,
+              "lb": 0.45359237
+            }
+          },
+          {
+            "key": "mass_180",
+            "type": "number",
+            "default_value": 9,
+            "min": 0,
+            "max": 1000000,
+            "step": 0.1,
+            "default_unit": "kg",
+            "allowed_units": [
+              "kg",
+              "t",
+              "g",
+              "lb"
+            ],
+            "unit_factors_to_si": {
+              "kg": 1,
+              "t": 1000,
+              "g": 0.001,
+              "lb": 0.45359237
+            }
+          },
+          {
+            "key": "ash_130",
+            "type": "number",
+            "default_value": 5,
+            "min": 0,
+            "max": 100,
+            "step": 0.1,
+            "default_unit": "%",
+            "allowed_units": [
+              "%"
+            ],
+            "unit_factors_to_si": {
+              "%": 1
+            }
+          },
+          {
+            "key": "ash_140",
+            "type": "number",
+            "default_value": 8,
+            "min": 0,
+            "max": 100,
+            "step": 0.1,
+            "default_unit": "%",
+            "allowed_units": [
+              "%"
+            ],
+            "unit_factors_to_si": {
+              "%": 1
+            }
+          },
+          {
+            "key": "ash_150",
+            "type": "number",
+            "default_value": 12,
+            "min": 0,
+            "max": 100,
+            "step": 0.1,
+            "default_unit": "%",
+            "allowed_units": [
+              "%"
+            ],
+            "unit_factors_to_si": {
+              "%": 1
+            }
+          },
+          {
+            "key": "ash_160",
+            "type": "number",
+            "default_value": 18,
+            "min": 0,
+            "max": 100,
+            "step": 0.1,
+            "default_unit": "%",
+            "allowed_units": [
+              "%"
+            ],
+            "unit_factors_to_si": {
+              "%": 1
+            }
+          },
+          {
+            "key": "ash_170",
+            "type": "number",
+            "default_value": 25,
+            "min": 0,
+            "max": 100,
+            "step": 0.1,
+            "default_unit": "%",
+            "allowed_units": [
+              "%"
+            ],
+            "unit_factors_to_si": {
+              "%": 1
+            }
+          },
+          {
+            "key": "ash_180",
+            "type": "number",
+            "default_value": 40,
+            "min": 0,
+            "max": 100,
+            "step": 0.1,
+            "default_unit": "%",
+            "allowed_units": [
+              "%"
+            ],
+            "unit_factors_to_si": {
+              "%": 1
+            }
+          },
+          {
+            "key": "separation_density",
+            "type": "number",
+            "default_value": 1.5,
+            "min": 1,
+            "max": 2.2,
+            "step": 0.01,
+            "default_unit": "g/cm3",
+            "allowed_units": [
+              "g/cm3",
+              "kg/m3",
+              "t/m3"
+            ],
+            "unit_factors_to_si": {
+              "g/cm3": 1,
+              "kg/m3": 0.001,
+              "t/m3": 1
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "key": "clean_coal_yield",
+            "unit": "%",
+            "precision": 2,
+            "is_primary": true
+          },
+          {
+            "key": "clean_coal_ash",
+            "unit": "%",
+            "precision": 2,
+            "is_primary": false
+          },
+          {
+            "key": "total_mass",
+            "unit": "kg",
+            "precision": 3,
+            "is_primary": false
+          },
+          {
+            "key": "near_density_yield",
+            "unit": "%",
+            "precision": 2,
+            "is_primary": false
+          },
+          {
+            "key": "float_yield_130",
+            "unit": "%",
+            "precision": 2,
+            "is_primary": false
+          }
+        ],
+        "supports_goal_seek": true
+      },
+      "sample_cases": [
+        {
+          "case_id": "case-01-standard",
+          "name_zh": "标准实验条件",
+          "name_zh_tw": "標準實驗條件",
+          "name_en": "Standard Lab Condition",
+          "name_ja": "標準実験条件",
+          "name_fr": "Condition standard de laboratoire",
+          "name_es": "Condición estándar de laboratorio",
+          "inputs": {
+            "mass_130": 18,
+            "mass_140": 12,
+            "mass_150": 3,
+            "mass_160": 2,
+            "mass_170": 6,
+            "mass_180": 9,
+            "ash_130": 5,
+            "ash_140": 8,
+            "ash_150": 12,
+            "ash_160": 18,
+            "ash_170": 25,
+            "ash_180": 40,
+            "separation_density": 1.5
+          },
+          "units": {
+            "mass_130": "kg",
+            "mass_140": "kg",
+            "mass_150": "kg",
+            "mass_160": "kg",
+            "mass_170": "kg",
+            "mass_180": "kg",
+            "ash_130": "%",
+            "ash_140": "%",
+            "ash_150": "%",
+            "ash_160": "%",
+            "ash_170": "%",
+            "ash_180": "%",
+            "separation_density": "g/cm3"
+          },
+          "expected_status": "safe"
+        },
+        {
+          "case_id": "case-02-high-load",
+          "name_zh": "临界反应/边界条件",
+          "name_zh_tw": "臨界反應/邊界條件",
+          "name_en": "Critical / Boundary Condition",
+          "name_ja": "臨界・境界実験条件",
+          "name_fr": "Condition critique / limite",
+          "name_es": "Condición crítica / límite",
+          "inputs": {
+            "mass_130": 16,
+            "mass_140": 11,
+            "mass_150": 5,
+            "mass_160": 4,
+            "mass_170": 7,
+            "mass_180": 7,
+            "ash_130": 5,
+            "ash_140": 8,
+            "ash_150": 12,
+            "ash_160": 18,
+            "ash_170": 25,
+            "ash_180": 40,
+            "separation_density": 1.5
+          },
+          "units": {
+            "mass_130": "kg",
+            "mass_140": "kg",
+            "mass_150": "kg",
+            "mass_160": "kg",
+            "mass_170": "kg",
+            "mass_180": "kg",
+            "ash_130": "%",
+            "ash_140": "%",
+            "ash_150": "%",
+            "ash_160": "%",
+            "ash_170": "%",
+            "ash_180": "%",
+            "separation_density": "g/cm3"
+          },
+          "expected_status": "warning"
+        },
+        {
+          "case_id": "case-03-critical-alert",
+          "name_zh": "超限/失稳条件",
+          "name_zh_tw": "超限/失穩條件",
+          "name_en": "Out-of-Range / Instability Alert",
+          "name_ja": "範囲超過・不安定警告",
+          "name_fr": "Alerte hors plage / instabilité",
+          "name_es": "Alerta fuera de rango / inestabilidad",
+          "inputs": {
+            "mass_130": 12,
+            "mass_140": 9,
+            "mass_150": 8,
+            "mass_160": 7,
+            "mass_170": 7,
+            "mass_180": 7,
+            "ash_130": 5,
+            "ash_140": 8,
+            "ash_150": 12,
+            "ash_160": 18,
+            "ash_170": 25,
+            "ash_180": 40,
+            "separation_density": 1.5
+          },
+          "units": {
+            "mass_130": "kg",
+            "mass_140": "kg",
+            "mass_150": "kg",
+            "mass_160": "kg",
+            "mass_170": "kg",
+            "mass_180": "kg",
+            "ash_130": "%",
+            "ash_140": "%",
+            "ash_150": "%",
+            "ash_160": "%",
+            "ash_170": "%",
+            "ash_180": "%",
+            "separation_density": "g/cm3"
+          },
+          "expected_status": "critical"
+        },
+        {
+          "case_id": "case-04-imperial-units",
+          "name_zh": "非SI/混合单位换算",
+          "name_zh_tw": "非SI/混合單位換算",
+          "name_en": "Non-SI / Mixed Units Conversion",
+          "name_ja": "非SI・混合単位換算",
+          "name_fr": "Conversion non-SI / unités mixtes",
+          "name_es": "Conversión no-SI / unidades mixtas",
+          "inputs": {
+            "mass_130": 0.018,
+            "mass_140": 0.012,
+            "mass_150": 0.003,
+            "mass_160": 0.002,
+            "mass_170": 0.006,
+            "mass_180": 0.009,
+            "ash_130": 5,
+            "ash_140": 8,
+            "ash_150": 12,
+            "ash_160": 18,
+            "ash_170": 25,
+            "ash_180": 40,
+            "separation_density": 1500
+          },
+          "units": {
+            "mass_130": "t",
+            "mass_140": "t",
+            "mass_150": "t",
+            "mass_160": "t",
+            "mass_170": "t",
+            "mass_180": "t",
+            "ash_130": "%",
+            "ash_140": "%",
+            "ash_150": "%",
+            "ash_160": "%",
+            "ash_170": "%",
+            "ash_180": "%",
+            "separation_density": "kg/m3"
+          },
+          "expected_status": "safe"
+        },
+        {
+          "case_id": "case-05-precision-check",
+          "name_zh": "精密误差与裕度校核",
+          "name_zh_tw": "精密誤差與裕度校核",
+          "name_en": "Precision & Error Margin Check",
+          "name_ja": "精密誤差・マージン検証",
+          "name_fr": "Contrôle d'erreur et de marge",
+          "name_es": "Control de error y margen",
+          "inputs": {
+            "mass_130": 18.2,
+            "mass_140": 12.1,
+            "mass_150": 2.9,
+            "mass_160": 1.9,
+            "mass_170": 6,
+            "mass_180": 8.9,
+            "ash_130": 5,
+            "ash_140": 8,
+            "ash_150": 12,
+            "ash_160": 18,
+            "ash_170": 25,
+            "ash_180": 40,
+            "separation_density": 1.5
+          },
+          "units": {
+            "mass_130": "kg",
+            "mass_140": "kg",
+            "mass_150": "kg",
+            "mass_160": "kg",
+            "mass_170": "kg",
+            "mass_180": "kg",
+            "ash_130": "%",
+            "ash_140": "%",
+            "ash_150": "%",
+            "ash_160": "%",
+            "ash_170": "%",
+            "ash_180": "%",
+            "separation_density": "g/cm3"
+          },
+          "expected_status": "safe"
+        }
+      ]
+    },
+    {
+      "id": "CH-1914",
+      "slug": "e7-wafer_fab_equipment-06-004--ch-1914",
+      "url": "https://www.supercalculator.top/calc/e7-wafer_fab_equipment-06-004--ch-1914",
+      "standard_ref": "EXT7-SEMIC1",
+      "title_en": "Dilute HF (DHF) Wet Clean — Particle Removal Efficiency Calculator",
+      "title_zh": "DHF稀氢氟酸湿法清洗 · 颗粒去除效率计算器",
+      "source_file": "src/e7-wafer_fab_equipment-06-004--ch-1914.js",
+      "schema_definition": {
+        "inputs": [
+          {
+            "key": "hf_concentration",
+            "type": "number",
+            "default_value": 1,
+            "min": 0.01,
+            "max": 10,
+            "step": 0.01,
+            "default_unit": "wt%",
+            "allowed_units": [
+              "wt%",
+              "mol/L"
+            ],
+            "unit_factors_to_si": {
+              "wt%": 0.49985,
+              "mol/L": 1
+            }
+          },
+          {
+            "key": "temperature",
+            "type": "number",
+            "default_value": 25,
+            "min": 5,
+            "max": 60,
+            "step": 0.1,
+            "default_unit": "°C",
+            "allowed_units": [
+              "°C",
+              "K"
+            ],
+            "unit_factors_to_si": {
+              "°C": 1,
+              "K": 1
+            }
+          },
+          {
+            "key": "etch_time",
+            "type": "number",
+            "default_value": 60,
+            "min": 1,
+            "max": 3600,
+            "step": 1,
+            "default_unit": "s",
+            "allowed_units": [
+              "s",
+              "min"
+            ],
+            "unit_factors_to_si": {
+              "s": 1,
+              "min": 60
+            }
+          },
+          {
+            "key": "particle_diameter",
+            "type": "number",
+            "default_value": 100,
+            "min": 10,
+            "max": 5000,
+            "step": 1,
+            "default_unit": "nm",
+            "allowed_units": [
+              "nm",
+              "µm"
+            ],
+            "unit_factors_to_si": {
+              "nm": 1,
+              "µm": 1000
+            }
+          },
+          {
+            "key": "oxide_thickness",
+            "type": "number",
+            "default_value": 10,
+            "min": 0.5,
+            "max": 1000,
+            "step": 0.1,
+            "default_unit": "nm",
+            "allowed_units": [
+              "nm",
+              "Å"
+            ],
+            "unit_factors_to_si": {
+              "nm": 1,
+              "Å": 0.1
+            }
+          },
+          {
+            "key": "megasonic_intensity",
+            "type": "number",
+            "default_value": 0,
+            "min": 0,
+            "max": 5,
+            "step": 0.05,
+            "default_unit": "W/cm²",
+            "allowed_units": [
+              "W/cm²",
+              "mW/cm²"
+            ],
+            "unit_factors_to_si": {
+              "W/cm²": 1,
+              "mW/cm²": 0.001
+            }
+          }
+        ],
+        "outputs": [
+          {
+            "key": "particle_removal_efficiency",
+            "unit": "%",
+            "precision": 2,
+            "is_primary": true
+          },
+          {
+            "key": "ph_value",
+            "unit": "",
+            "precision": 3,
+            "is_primary": false
+          },
+          {
+            "key": "hf_molarity",
+            "unit": "mol/L",
+            "precision": 4,
+            "is_primary": false
+          },
+          {
+            "key": "etch_rate",
+            "unit": "Å/min",
+            "precision": 3,
+            "is_primary": false
+          },
+          {
+            "key": "etch_depth",
+            "unit": "Å",
+            "precision": 2,
+            "is_primary": false
+          },
+          {
+            "key": "oxide_loss_ratio",
+            "unit": "%",
+            "precision": 2,
+            "is_primary": false
+          }
+        ],
+        "supports_goal_seek": true
+      },
+      "sample_cases": [
+        {
+          "case_id": "case-01-standard",
+          "name_zh": "标准实验条件",
+          "name_zh_tw": "標準實驗條件",
+          "name_en": "Standard Lab Condition",
+          "name_ja": "標準実験条件",
+          "name_fr": "Condition standard de laboratoire",
+          "name_es": "Condición estándar de laboratorio",
+          "inputs": {
+            "hf_concentration": 1,
+            "temperature": 25,
+            "etch_time": 60,
+            "particle_diameter": 100,
+            "oxide_thickness": 10,
+            "megasonic_intensity": 0
+          },
+          "units": {
+            "hf_concentration": "wt%",
+            "temperature": "°C",
+            "etch_time": "s",
+            "particle_diameter": "nm",
+            "oxide_thickness": "nm",
+            "megasonic_intensity": "W/cm²"
+          },
+          "expected_status": "safe"
+        },
+        {
+          "case_id": "case-02-high-load",
+          "name_zh": "临界反应/边界条件",
+          "name_zh_tw": "臨界反應/邊界條件",
+          "name_en": "Critical / Boundary Condition",
+          "name_ja": "臨界・境界実験条件",
+          "name_fr": "Condition critique / limite",
+          "name_es": "Condición crítica / límite",
+          "inputs": {
+            "hf_concentration": 0.5,
+            "temperature": 25,
+            "etch_time": 60,
+            "particle_diameter": 100,
+            "oxide_thickness": 10,
+            "megasonic_intensity": 0
+          },
+          "units": {
+            "hf_concentration": "wt%",
+            "temperature": "°C",
+            "etch_time": "s",
+            "particle_diameter": "nm",
+            "oxide_thickness": "nm",
+            "megasonic_intensity": "W/cm²"
+          },
+          "expected_status": "warning"
+        },
+        {
+          "case_id": "case-03-critical-alert",
+          "name_zh": "超限/失稳条件",
+          "name_zh_tw": "超限/失穩條件",
+          "name_en": "Out-of-Range / Instability Alert",
+          "name_ja": "範囲超過・不安定警告",
+          "name_fr": "Alerte hors plage / instabilité",
+          "name_es": "Alerta fuera de rango / inestabilidad",
+          "inputs": {
+            "hf_concentration": 0.2,
+            "temperature": 20,
+            "etch_time": 30,
+            "particle_diameter": 200,
+            "oxide_thickness": 5,
+            "megasonic_intensity": 0
+          },
+          "units": {
+            "hf_concentration": "wt%",
+            "temperature": "°C",
+            "etch_time": "s",
+            "particle_diameter": "nm",
+            "oxide_thickness": "nm",
+            "megasonic_intensity": "W/cm²"
+          },
+          "expected_status": "critical"
+        },
+        {
+          "case_id": "case-04-imperial-units",
+          "name_zh": "非SI/混合单位换算",
+          "name_zh_tw": "非SI/混合單位換算",
+          "name_en": "Non-SI / Mixed Units Conversion",
+          "name_ja": "非SI・混合単位換算",
+          "name_fr": "Conversion non-SI / unités mixtes",
+          "name_es": "Conversión no-SI / unidades mixtas",
+          "inputs": {
+            "hf_concentration": 0.5,
+            "temperature": 298.15,
+            "etch_time": 2,
+            "particle_diameter": 0.1,
+            "oxide_thickness": 100,
+            "megasonic_intensity": 0
+          },
+          "units": {
+            "hf_concentration": "mol/L",
+            "temperature": "K",
+            "etch_time": "min",
+            "particle_diameter": "µm",
+            "oxide_thickness": "Å",
+            "megasonic_intensity": "mW/cm²"
+          },
+          "expected_status": "safe"
+        },
+        {
+          "case_id": "case-05-precision-check",
+          "name_zh": "精密误差与裕度校核",
+          "name_zh_tw": "精密誤差與裕度校核",
+          "name_en": "Precision & Error Margin Check",
+          "name_ja": "精密誤差・マージン検証",
+          "name_fr": "Contrôle d'erreur et de marge",
+          "name_es": "Control de error y margen",
+          "inputs": {
+            "hf_concentration": 0.8,
+            "temperature": 22,
+            "etch_time": 90,
+            "particle_diameter": 150,
+            "oxide_thickness": 8,
+            "megasonic_intensity": 0
+          },
+          "units": {
+            "hf_concentration": "wt%",
+            "temperature": "°C",
+            "etch_time": "s",
+            "particle_diameter": "nm",
+            "oxide_thickness": "nm",
+            "megasonic_intensity": "W/cm²"
+          },
+          "expected_status": "safe"
+        }
+      ]
+    }
+  ]
+}
